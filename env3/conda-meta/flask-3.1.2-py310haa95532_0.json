@@ -1,0 +1,521 @@
+{
+  "build": "py310haa95532_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [
+    "asgiref >=3.2"
+  ],
+  "depends": [
+    "blinker >=1.9",
+    "click >=8.1.3",
+    "itsdangerous >=2.2.0",
+    "jinja2 >=3.1.2",
+    "markupsafe >=2.1.1",
+    "python >=3.10,<3.11.0a0",
+    "werkzeug >=3.1.0"
+  ],
+  "extracted_package_dir": "C:\\Users\\manis\\anaconda3\\pkgs\\flask-3.1.2-py310haa95532_0",
+  "files": [
+    "Lib/site-packages/flask-3.1.2.dist-info/INSTALLER",
+    "Lib/site-packages/flask-3.1.2.dist-info/METADATA",
+    "Lib/site-packages/flask-3.1.2.dist-info/RECORD",
+    "Lib/site-packages/flask-3.1.2.dist-info/REQUESTED",
+    "Lib/site-packages/flask-3.1.2.dist-info/WHEEL",
+    "Lib/site-packages/flask-3.1.2.dist-info/direct_url.json",
+    "Lib/site-packages/flask-3.1.2.dist-info/entry_points.txt",
+    "Lib/site-packages/flask-3.1.2.dist-info/licenses/LICENSE.txt",
+    "Lib/site-packages/flask/__init__.py",
+    "Lib/site-packages/flask/__main__.py",
+    "Lib/site-packages/flask/__pycache__/__init__.cpython-310.pyc",
+    "Lib/site-packages/flask/__pycache__/__main__.cpython-310.pyc",
+    "Lib/site-packages/flask/__pycache__/app.cpython-310.pyc",
+    "Lib/site-packages/flask/__pycache__/blueprints.cpython-310.pyc",
+    "Lib/site-packages/flask/__pycache__/cli.cpython-310.pyc",
+    "Lib/site-packages/flask/__pycache__/config.cpython-310.pyc",
+    "Lib/site-packages/flask/__pycache__/ctx.cpython-310.pyc",
+    "Lib/site-packages/flask/__pycache__/debughelpers.cpython-310.pyc",
+    "Lib/site-packages/flask/__pycache__/globals.cpython-310.pyc",
+    "Lib/site-packages/flask/__pycache__/helpers.cpython-310.pyc",
+    "Lib/site-packages/flask/__pycache__/logging.cpython-310.pyc",
+    "Lib/site-packages/flask/__pycache__/sessions.cpython-310.pyc",
+    "Lib/site-packages/flask/__pycache__/signals.cpython-310.pyc",
+    "Lib/site-packages/flask/__pycache__/templating.cpython-310.pyc",
+    "Lib/site-packages/flask/__pycache__/testing.cpython-310.pyc",
+    "Lib/site-packages/flask/__pycache__/typing.cpython-310.pyc",
+    "Lib/site-packages/flask/__pycache__/views.cpython-310.pyc",
+    "Lib/site-packages/flask/__pycache__/wrappers.cpython-310.pyc",
+    "Lib/site-packages/flask/app.py",
+    "Lib/site-packages/flask/blueprints.py",
+    "Lib/site-packages/flask/cli.py",
+    "Lib/site-packages/flask/config.py",
+    "Lib/site-packages/flask/ctx.py",
+    "Lib/site-packages/flask/debughelpers.py",
+    "Lib/site-packages/flask/globals.py",
+    "Lib/site-packages/flask/helpers.py",
+    "Lib/site-packages/flask/json/__init__.py",
+    "Lib/site-packages/flask/json/__pycache__/__init__.cpython-310.pyc",
+    "Lib/site-packages/flask/json/__pycache__/provider.cpython-310.pyc",
+    "Lib/site-packages/flask/json/__pycache__/tag.cpython-310.pyc",
+    "Lib/site-packages/flask/json/provider.py",
+    "Lib/site-packages/flask/json/tag.py",
+    "Lib/site-packages/flask/logging.py",
+    "Lib/site-packages/flask/py.typed",
+    "Lib/site-packages/flask/sansio/README.md",
+    "Lib/site-packages/flask/sansio/__pycache__/app.cpython-310.pyc",
+    "Lib/site-packages/flask/sansio/__pycache__/blueprints.cpython-310.pyc",
+    "Lib/site-packages/flask/sansio/__pycache__/scaffold.cpython-310.pyc",
+    "Lib/site-packages/flask/sansio/app.py",
+    "Lib/site-packages/flask/sansio/blueprints.py",
+    "Lib/site-packages/flask/sansio/scaffold.py",
+    "Lib/site-packages/flask/sessions.py",
+    "Lib/site-packages/flask/signals.py",
+    "Lib/site-packages/flask/templating.py",
+    "Lib/site-packages/flask/testing.py",
+    "Lib/site-packages/flask/typing.py",
+    "Lib/site-packages/flask/views.py",
+    "Lib/site-packages/flask/wrappers.py",
+    "Scripts/flask-script.py",
+    "Scripts/flask.exe"
+  ],
+  "fn": "flask-3.1.2-py310haa95532_0.conda",
+  "license": "BSD-3-Clause",
+  "link": {
+    "source": "C:\\Users\\manis\\anaconda3\\pkgs\\flask-3.1.2-py310haa95532_0",
+    "type": 1
+  },
+  "md5": "5d98b56c3dc6e3b523f01d81db0732d8",
+  "name": "flask",
+  "package_tarball_full_path": "C:\\Users\\manis\\anaconda3\\pkgs\\flask-3.1.2-py310haa95532_0.conda",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "Lib/site-packages/flask-3.1.2.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5
+      },
+      {
+        "_path": "Lib/site-packages/flask-3.1.2.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "a1183adc300021ca0b02bee4cd380810a7e6f3fe07313469996988a6d758fe3b",
+        "sha256_in_prefix": "a1183adc300021ca0b02bee4cd380810a7e6f3fe07313469996988a6d758fe3b",
+        "size_in_bytes": 3167
+      },
+      {
+        "_path": "Lib/site-packages/flask-3.1.2.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "7fbaa98748d7a4207a27d4133a55d3309b21c972c4342b80472013dce0eead22",
+        "sha256_in_prefix": "7fbaa98748d7a4207a27d4133a55d3309b21c972c4342b80472013dce0eead22",
+        "size_in_bytes": 3822
+      },
+      {
+        "_path": "Lib/site-packages/flask-3.1.2.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "Lib/site-packages/flask-3.1.2.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "1b68144734c4b66791f27add5d425f3620775585718a03d0f9b110ba3a4d88db",
+        "sha256_in_prefix": "1b68144734c4b66791f27add5d425f3620775585718a03d0f9b110ba3a4d88db",
+        "size_in_bytes": 82
+      },
+      {
+        "_path": "Lib/site-packages/flask-3.1.2.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "5987bf6812bee9c7c0cb1aac92de559caae36832abfcbf1b34a056a04b7fa567",
+        "sha256_in_prefix": "5987bf6812bee9c7c0cb1aac92de559caae36832abfcbf1b34a056a04b7fa567",
+        "size_in_bytes": 85
+      },
+      {
+        "_path": "Lib/site-packages/flask-3.1.2.dist-info/entry_points.txt",
+        "path_type": "hardlink",
+        "sha256": "6c13fb853392e5fcfdccbb42eec3e87c164094c904bc1c6eecaa92ea5e65bdce",
+        "sha256_in_prefix": "6c13fb853392e5fcfdccbb42eec3e87c164094c904bc1c6eecaa92ea5e65bdce",
+        "size_in_bytes": 40
+      },
+      {
+        "_path": "Lib/site-packages/flask-3.1.2.dist-info/licenses/LICENSE.txt",
+        "path_type": "hardlink",
+        "sha256": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea",
+        "sha256_in_prefix": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea",
+        "size_in_bytes": 1475
+      },
+      {
+        "_path": "Lib/site-packages/flask/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "987bc937d4b0b65d510ed8c2a82218c889e22bf499fe5fe1a94ca73b382927da",
+        "sha256_in_prefix": "987bc937d4b0b65d510ed8c2a82218c889e22bf499fe5fe1a94ca73b382927da",
+        "size_in_bytes": 2701
+      },
+      {
+        "_path": "Lib/site-packages/flask/__main__.py",
+        "path_type": "hardlink",
+        "sha256": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+        "sha256_in_prefix": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+        "size_in_bytes": 30
+      },
+      {
+        "_path": "Lib/site-packages/flask/__pycache__/__init__.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "dece6d1536a1bccd40b5cc55e576ca9b1018cbf5a8c4a6fad14e183c855bcf46",
+        "sha256_in_prefix": "dece6d1536a1bccd40b5cc55e576ca9b1018cbf5a8c4a6fad14e183c855bcf46",
+        "size_in_bytes": 2272
+      },
+      {
+        "_path": "Lib/site-packages/flask/__pycache__/__main__.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "34bf6ac730b19e1cd51993e0f32a6f68f3ef33bc00b82a526b729be1cefc3de8",
+        "sha256_in_prefix": "34bf6ac730b19e1cd51993e0f32a6f68f3ef33bc00b82a526b729be1cefc3de8",
+        "size_in_bytes": 168
+      },
+      {
+        "_path": "Lib/site-packages/flask/__pycache__/app.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "094ba07a17db33c81b7d29b2bcb7e03fe2f40b986077ad4543e1396c4b6d41c1",
+        "sha256_in_prefix": "094ba07a17db33c81b7d29b2bcb7e03fe2f40b986077ad4543e1396c4b6d41c1",
+        "size_in_bytes": 50831
+      },
+      {
+        "_path": "Lib/site-packages/flask/__pycache__/blueprints.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "d605bcc095600ff69c749d64f3f06f95330a8063ccd7716d0b0957221752246c",
+        "sha256_in_prefix": "d605bcc095600ff69c749d64f3f06f95330a8063ccd7716d0b0957221752246c",
+        "size_in_bytes": 4123
+      },
+      {
+        "_path": "Lib/site-packages/flask/__pycache__/cli.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "cd8e16d3fc18176ec4ea087ef991cd7e8544c15f0127b1660ac2b55dfbb4f305",
+        "sha256_in_prefix": "cd8e16d3fc18176ec4ea087ef991cd7e8544c15f0127b1660ac2b55dfbb4f305",
+        "size_in_bytes": 29936
+      },
+      {
+        "_path": "Lib/site-packages/flask/__pycache__/config.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "7c630dc8c23986cc4346c5f190bdcda5b84a4d0e87dc70061e8eb190763a6849",
+        "sha256_in_prefix": "7c630dc8c23986cc4346c5f190bdcda5b84a4d0e87dc70061e8eb190763a6849",
+        "size_in_bytes": 13361
+      },
+      {
+        "_path": "Lib/site-packages/flask/__pycache__/ctx.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "bf20ce56926fcf422c5a06a438bdf88c0d8463617368f08177a7ff17834c7fa4",
+        "sha256_in_prefix": "bf20ce56926fcf422c5a06a438bdf88c0d8463617368f08177a7ff17834c7fa4",
+        "size_in_bytes": 14809
+      },
+      {
+        "_path": "Lib/site-packages/flask/__pycache__/debughelpers.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "abd6e91289141737ba098fb4eec0d5bac110ea7f4c33cb60ebd2ca601467e09f",
+        "sha256_in_prefix": "abd6e91289141737ba098fb4eec0d5bac110ea7f4c33cb60ebd2ca601467e09f",
+        "size_in_bytes": 6547
+      },
+      {
+        "_path": "Lib/site-packages/flask/__pycache__/globals.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "07449f80fc0cede1a6c9f69c1ad96d384786876bfd40ca86249a90fb8848b547",
+        "sha256_in_prefix": "07449f80fc0cede1a6c9f69c1ad96d384786876bfd40ca86249a90fb8848b547",
+        "size_in_bytes": 1536
+      },
+      {
+        "_path": "Lib/site-packages/flask/__pycache__/helpers.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "9a9957dc3583eca44f42af9ba7eea470ef7b258c1d14e9f81cc9615fce626fd5",
+        "sha256_in_prefix": "9a9957dc3583eca44f42af9ba7eea470ef7b258c1d14e9f81cc9615fce626fd5",
+        "size_in_bytes": 22083
+      },
+      {
+        "_path": "Lib/site-packages/flask/__pycache__/logging.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "d0c77f678f6541df8fce6c68560f470ef764e97ce4c126c952ce873f50436b1b",
+        "sha256_in_prefix": "d0c77f678f6541df8fce6c68560f470ef764e97ce4c126c952ce873f50436b1b",
+        "size_in_bytes": 2503
+      },
+      {
+        "_path": "Lib/site-packages/flask/__pycache__/sessions.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "ada04d5a1c6e0851fe6df142359da127bbb82c1672d89e9e74ff7f1b921927c7",
+        "sha256_in_prefix": "ada04d5a1c6e0851fe6df142359da127bbb82c1672d89e9e74ff7f1b921927c7",
+        "size_in_bytes": 14217
+      },
+      {
+        "_path": "Lib/site-packages/flask/__pycache__/signals.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "51fe3a5643d8c5bcd3868b4584649476d5a5bd7a6ed76f7abed1ec2414ef82c7",
+        "sha256_in_prefix": "51fe3a5643d8c5bcd3868b4584649476d5a5bd7a6ed76f7abed1ec2414ef82c7",
+        "size_in_bytes": 766
+      },
+      {
+        "_path": "Lib/site-packages/flask/__pycache__/templating.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "5b66b3e5fd11addaf3f514d7219ce52f68cb58e6fc82ec892126de9915f805f0",
+        "sha256_in_prefix": "5b66b3e5fd11addaf3f514d7219ce52f68cb58e6fc82ec892126de9915f805f0",
+        "size_in_bytes": 7039
+      },
+      {
+        "_path": "Lib/site-packages/flask/__pycache__/testing.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "320fe02a1f8e7ea8ae9f98aa63e66842b5cf7004abec40aa12d86cce4ad4e0de",
+        "sha256_in_prefix": "320fe02a1f8e7ea8ae9f98aa63e66842b5cf7004abec40aa12d86cce4ad4e0de",
+        "size_in_bytes": 9790
+      },
+      {
+        "_path": "Lib/site-packages/flask/__pycache__/typing.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "05965f549a8a3a3e8644f417f43ac19b45c588d83e4522ebc35a290f9d0bd321",
+        "sha256_in_prefix": "05965f549a8a3a3e8644f417f43ac19b45c588d83e4522ebc35a290f9d0bd321",
+        "size_in_bytes": 1843
+      },
+      {
+        "_path": "Lib/site-packages/flask/__pycache__/views.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "9f7bef74c7966ec7929103b68d27e770a75d9589eaa554e58425ffb303b0d8db",
+        "sha256_in_prefix": "9f7bef74c7966ec7929103b68d27e770a75d9589eaa554e58425ffb303b0d8db",
+        "size_in_bytes": 5504
+      },
+      {
+        "_path": "Lib/site-packages/flask/__pycache__/wrappers.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "14f624a47e5acf06443520fd20c3ea5916c0d5a3091fdcf63343251c9badc33b",
+        "sha256_in_prefix": "14f624a47e5acf06443520fd20c3ea5916c0d5a3091fdcf63343251c9badc33b",
+        "size_in_bytes": 8346
+      },
+      {
+        "_path": "Lib/site-packages/flask/app.py",
+        "path_type": "hardlink",
+        "sha256": "5c6aa0151b0b8018732280761d27eda0c4c83378630e21faadd57b73783720a7",
+        "sha256_in_prefix": "5c6aa0151b0b8018732280761d27eda0c4c83378630e21faadd57b73783720a7",
+        "size_in_bytes": 61744
+      },
+      {
+        "_path": "Lib/site-packages/flask/blueprints.py",
+        "path_type": "hardlink",
+        "sha256": "a79404da5635f0622d6ddaff44a46967c0e8d7b8343ef4062206644940e15f69",
+        "sha256_in_prefix": "a79404da5635f0622d6ddaff44a46967c0e8d7b8343ef4062206644940e15f69",
+        "size_in_bytes": 4541
+      },
+      {
+        "_path": "Lib/site-packages/flask/cli.py",
+        "path_type": "hardlink",
+        "sha256": "3df87bdbe07196fa07d101c20ce7351ef5c6ecaab95deb5fdf3ccdcf690d4879",
+        "sha256_in_prefix": "3df87bdbe07196fa07d101c20ce7351ef5c6ecaab95deb5fdf3ccdcf690d4879",
+        "size_in_bytes": 37184
+      },
+      {
+        "_path": "Lib/site-packages/flask/config.py",
+        "path_type": "hardlink",
+        "sha256": "3e2a85d033da9ba1d6d051f8087d61a574c17b7d0d4b38cf10ec2bcf56fa92dd",
+        "sha256_in_prefix": "3e2a85d033da9ba1d6d051f8087d61a574c17b7d0d4b38cf10ec2bcf56fa92dd",
+        "size_in_bytes": 13219
+      },
+      {
+        "_path": "Lib/site-packages/flask/ctx.py",
+        "path_type": "hardlink",
+        "sha256": "b0f2b36a1aad831692eced32f44fcdcd424d503c930fa3381a40eb56ed9f5376",
+        "sha256_in_prefix": "b0f2b36a1aad831692eced32f44fcdcd424d503c930fa3381a40eb56ed9f5376",
+        "size_in_bytes": 15064
+      },
+      {
+        "_path": "Lib/site-packages/flask/debughelpers.py",
+        "path_type": "hardlink",
+        "sha256": "3c6203852b56fde7d18e969adf31c8a68fa1b52b49391e35229dce2563d8070a",
+        "sha256_in_prefix": "3c6203852b56fde7d18e969adf31c8a68fa1b52b49391e35229dce2563d8070a",
+        "size_in_bytes": 6080
+      },
+      {
+        "_path": "Lib/site-packages/flask/globals.py",
+        "path_type": "hardlink",
+        "sha256": "5dd419992b4198f22cf2df77b63c7aa4eec19b78286c068e3569057141da19ab",
+        "sha256_in_prefix": "5dd419992b4198f22cf2df77b63c7aa4eec19b78286c068e3569057141da19ab",
+        "size_in_bytes": 1713
+      },
+      {
+        "_path": "Lib/site-packages/flask/helpers.py",
+        "path_type": "hardlink",
+        "sha256": "ac96607bbfc9dbcf09d5442fe7e90d7f8a046b0df7d8f3fc3535b44112016d71",
+        "sha256_in_prefix": "ac96607bbfc9dbcf09d5442fe7e90d7f8a046b0df7d8f3fc3535b44112016d71",
+        "size_in_bytes": 23517
+      },
+      {
+        "_path": "Lib/site-packages/flask/json/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "84b351f3df296aaa1e7dd78086b69ae70c89cbe6e6441da4d9d578120572d99f",
+        "sha256_in_prefix": "84b351f3df296aaa1e7dd78086b69ae70c89cbe6e6441da4d9d578120572d99f",
+        "size_in_bytes": 5602
+      },
+      {
+        "_path": "Lib/site-packages/flask/json/__pycache__/__init__.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "df7b825c8797f32ad2770248c590cbb67951bdc2c5ba03cabf12864e86f1a635",
+        "sha256_in_prefix": "df7b825c8797f32ad2770248c590cbb67951bdc2c5ba03cabf12864e86f1a635",
+        "size_in_bytes": 5950
+      },
+      {
+        "_path": "Lib/site-packages/flask/json/__pycache__/provider.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "a0768f50dd1d7f1eade8723184ad1fd481438fbba41b104adfd097fc2d5037be",
+        "sha256_in_prefix": "a0768f50dd1d7f1eade8723184ad1fd481438fbba41b104adfd097fc2d5037be",
+        "size_in_bytes": 7642
+      },
+      {
+        "_path": "Lib/site-packages/flask/json/__pycache__/tag.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "f3a8c48d131662801a63817d68ce5d79f2a196cd69daa25be0743f4814238108",
+        "sha256_in_prefix": "f3a8c48d131662801a63817d68ce5d79f2a196cd69daa25be0743f4814238108",
+        "size_in_bytes": 11600
+      },
+      {
+        "_path": "Lib/site-packages/flask/json/provider.py",
+        "path_type": "hardlink",
+        "sha256": "e62984cd8e478d5d87a1456b41b24ba970b330da595df0f46355ea74b5765c10",
+        "sha256_in_prefix": "e62984cd8e478d5d87a1456b41b24ba970b330da595df0f46355ea74b5765c10",
+        "size_in_bytes": 7672
+      },
+      {
+        "_path": "Lib/site-packages/flask/json/tag.py",
+        "path_type": "hardlink",
+        "sha256": "0e168dc2e20e85db7647be28382f58e19f19a6bc4562245be5d50fe5bcb220dc",
+        "sha256_in_prefix": "0e168dc2e20e85db7647be28382f58e19f19a6bc4562245be5d50fe5bcb220dc",
+        "size_in_bytes": 9281
+      },
+      {
+        "_path": "Lib/site-packages/flask/logging.py",
+        "path_type": "hardlink",
+        "sha256": "f2c33758c4ee6e2d5c05bd9cfe53e45a937427c74c02aae029160b2e2d5d0952",
+        "sha256_in_prefix": "f2c33758c4ee6e2d5c05bd9cfe53e45a937427c74c02aae029160b2e2d5d0952",
+        "size_in_bytes": 2377
+      },
+      {
+        "_path": "Lib/site-packages/flask/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "Lib/site-packages/flask/sansio/README.md",
+        "path_type": "hardlink",
+        "sha256": "fb45f5b440a78a59b3d5ca20c7e621370e5dee0b8aec62ababf0c45763b3954d",
+        "sha256_in_prefix": "fb45f5b440a78a59b3d5ca20c7e621370e5dee0b8aec62ababf0c45763b3954d",
+        "size_in_bytes": 228
+      },
+      {
+        "_path": "Lib/site-packages/flask/sansio/__pycache__/app.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "fa8901c0533bb22a2b07ab58df11f26ad96c0ac1fafa12fb3dfbc1a4bb894766",
+        "sha256_in_prefix": "fa8901c0533bb22a2b07ab58df11f26ad96c0ac1fafa12fb3dfbc1a4bb894766",
+        "size_in_bytes": 28596
+      },
+      {
+        "_path": "Lib/site-packages/flask/sansio/__pycache__/blueprints.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "2a8c35b2a733b322ab94b4fcbd8e507e46b5a1dbb993861b7e96cdbe0e67c222",
+        "sha256_in_prefix": "2a8c35b2a733b322ab94b4fcbd8e507e46b5a1dbb993861b7e96cdbe0e67c222",
+        "size_in_bytes": 22889
+      },
+      {
+        "_path": "Lib/site-packages/flask/sansio/__pycache__/scaffold.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "52c4046532b209c29663557f6fde7f3c9524fafe0027d055214b456d2878d451",
+        "sha256_in_prefix": "52c4046532b209c29663557f6fde7f3c9524fafe0027d055214b456d2878d451",
+        "size_in_bytes": 23806
+      },
+      {
+        "_path": "Lib/site-packages/flask/sansio/app.py",
+        "path_type": "hardlink",
+        "sha256": "e446f1c0739c86072966a4326a503dbf20c1a299273af0e0e815705c5c850f6b",
+        "sha256_in_prefix": "e446f1c0739c86072966a4326a503dbf20c1a299273af0e0e815705c5c850f6b",
+        "size_in_bytes": 38099
+      },
+      {
+        "_path": "Lib/site-packages/flask/sansio/blueprints.py",
+        "path_type": "hardlink",
+        "sha256": "4ea7beec4919fad6d67219bc883a027c3f38f1fd3fde72efe8d3637883ef1f03",
+        "sha256_in_prefix": "4ea7beec4919fad6d67219bc883a027c3f38f1fd3fde72efe8d3637883ef1f03",
+        "size_in_bytes": 24637
+      },
+      {
+        "_path": "Lib/site-packages/flask/sansio/scaffold.py",
+        "path_type": "hardlink",
+        "sha256": "c120125d8745456266a9c2f45eaf93ecdf8f0d55128851af8cef643d9839f1b9",
+        "sha256_in_prefix": "c120125d8745456266a9c2f45eaf93ecdf8f0d55128851af8cef643d9839f1b9",
+        "size_in_bytes": 30371
+      },
+      {
+        "_path": "Lib/site-packages/flask/sessions.py",
+        "path_type": "hardlink",
+        "sha256": "76ebd81a608687f1f772032ecb6a1e4a3ac2b02bcbca517808128e5e9374426b",
+        "sha256_in_prefix": "76ebd81a608687f1f772032ecb6a1e4a3ac2b02bcbca517808128e5e9374426b",
+        "size_in_bytes": 15480
+      },
+      {
+        "_path": "Lib/site-packages/flask/signals.py",
+        "path_type": "hardlink",
+        "sha256": "57b94c530c3b0aa809d93854067d4f89ab59b506a73b2b7b399a6ed86648fb7e",
+        "sha256_in_prefix": "57b94c530c3b0aa809d93854067d4f89ab59b506a73b2b7b399a6ed86648fb7e",
+        "size_in_bytes": 750
+      },
+      {
+        "_path": "Lib/site-packages/flask/templating.py",
+        "path_type": "hardlink",
+        "sha256": "207b1db05f9e0493c2244d0024b0a2d558619f2b4e19dcc70a7df24e1cfcedce",
+        "sha256_in_prefix": "207b1db05f9e0493c2244d0024b0a2d558619f2b4e19dcc70a7df24e1cfcedce",
+        "size_in_bytes": 7536
+      },
+      {
+        "_path": "Lib/site-packages/flask/testing.py",
+        "path_type": "hardlink",
+        "sha256": "cf30bb5f184158e3fd1faf7b215ff8486ecb8372f36f93d68b210ff77fca4171",
+        "sha256_in_prefix": "cf30bb5f184158e3fd1faf7b215ff8486ecb8372f36f93d68b210ff77fca4171",
+        "size_in_bytes": 10117
+      },
+      {
+        "_path": "Lib/site-packages/flask/typing.py",
+        "path_type": "hardlink",
+        "sha256": "2fe2f9b768ca812d1a3a65618a843fca5a9c8225459c0eb2c4ef912cd86af865",
+        "sha256_in_prefix": "2fe2f9b768ca812d1a3a65618a843fca5a9c8225459c0eb2c4ef912cd86af865",
+        "size_in_bytes": 3293
+      },
+      {
+        "_path": "Lib/site-packages/flask/views.py",
+        "path_type": "hardlink",
+        "sha256": "c73271ea826a18495386d12085937b65018cc394c3172b91c5491e73046e0280",
+        "sha256_in_prefix": "c73271ea826a18495386d12085937b65018cc394c3172b91c5491e73046e0280",
+        "size_in_bytes": 6962
+      },
+      {
+        "_path": "Lib/site-packages/flask/wrappers.py",
+        "path_type": "hardlink",
+        "sha256": "8d492fe2655e93622ae21c3177846faab20c6faf41bf43c49438162e6779391a",
+        "sha256_in_prefix": "8d492fe2655e93622ae21c3177846faab20c6faf41bf43c49438162e6779391a",
+        "size_in_bytes": 9406
+      },
+      {
+        "_path": "Scripts/flask-script.py",
+        "path_type": "hardlink",
+        "sha256": "7f000bbfe275df58416f9c9a9b5997978b1bc6b150619d8267d6453794407682",
+        "sha256_in_prefix": "7f000bbfe275df58416f9c9a9b5997978b1bc6b150619d8267d6453794407682",
+        "size_in_bytes": 203
+      },
+      {
+        "_path": "Scripts/flask.exe",
+        "path_type": "hardlink",
+        "sha256": "f24d102084620e54fe68d07f6e9169118b283f8d33d0c8f4b974c2e05a306059",
+        "sha256_in_prefix": "f24d102084620e54fe68d07f6e9169118b283f8d33d0c8f4b974c2e05a306059",
+        "size_in_bytes": 54032
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "flask",
+  "sha256": "b11b80a90309bd9fc1bb7df68731e5e6b87ac81d3ce9e356c78e94d69a31f0e3",
+  "size": 215750,
+  "subdir": "win-64",
+  "timestamp": 1756453332000,
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/flask-3.1.2-py310haa95532_0.conda",
+  "version": "3.1.2"
+}

@@ -1,0 +1,24 @@
+<div class="card p-3">
+    <h3 class="text-warning">Predicted Disease: {{ predicted_disease }}</h3>
+    <p><strong>Description:</strong> {{ dis_des }}</p>
+</div>
+
+<div class="card p-3">
+    <h5>Precautions</h5>
+    <ul>{% for p in my_precautions %}<li>{{ p }}</li>{% endfor %}</ul>
+</div>
+
+<div class="card p-3">
+    <h5>Medications</h5>
+    <ul>{% for med in my_medications %}<li>{{ med }}</li>{% endfor %}</ul>
+</div>
+
+<div class="card p-3">
+    <h5>Recommended Diet</h5>
+    <ul>{% for d in my_diet %}<li>{{ d }}</li>{% endfor %}</ul>
+</div>
+
+<div class="card p-3">
+    <h5>Workout</h5>
+    <ul>{% for w in workout %}<li>{{ w }}</li>{% endfor %}</ul>
+</div>

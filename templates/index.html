@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Disease Prediction System</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+body { background-color: #121212; color: white; }
+.container-box { background: black; color: white; border-radius: 15px; padding: 40px; margin-top: 30px; }
+.scroll-box { max-height: 250px; overflow-y: auto; border: 1px solid white; padding: 10px; border-radius: 10px; }
+.result-box { margin-top: 20px; }
+.error-msg { color: red; font-weight: bold; }
+.card { background: #1e1e1e; color: white; border-radius: 12px; margin-bottom: 20px; }
+.card h5 { color: #ffc107; }
+</style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="/">Disease Predictor</a>
+  </div>
+</nav>
+
+<div class="container container-box">
+  <h2 class="mb-4">Select Your Symptoms</h2>
+  <form autocomplete="off">
+    <div class="scroll-box">
+      {% for symptom in symptoms_list %}
+      <div class="form-check">
+        <input class="form-check-input" type="checkbox" name="symptoms" value="{{ symptom }}" id="{{ symptom }}">
+        <label class="form-check-label" for="{{ symptom }}">{{ symptom }}</label>
+      </div>
+      {% endfor %}
+    </div>
+    <br>
+    <button type="submit" class="btn btn-danger btn-lg w-100">Predict</button>
+  </form>
+</div>
+
+<!-- Results container -->
+<div id="results" class="container result-box"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+document.querySelector("form").addEventListener("submit", async function(e) {
+    e.preventDefault(); // prevent page reload
+
+    // Collect selected symptoms
+    const symptoms = Array.from(document.querySelectorAll("input[name='symptoms']:checked"))
+                           .map(cb => cb.value);
+
+    // Send POST request as JSON
+    const response = await fetch("/predict", {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json" // important
+        },
+        body: JSON.stringify({ symptoms })  // convert JS array to JSON
+    });
+
+    const data = await response.text();
+    document.getElementById("results").innerHTML = data;
+
+    // Clear checkboxes
+    document.querySelectorAll("input[type=checkbox]").forEach(cb => cb.checked = false);
+});
+</script>
+
+
+</body>
+</html>
